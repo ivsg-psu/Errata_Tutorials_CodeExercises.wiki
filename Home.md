@@ -36,3 +36,19 @@ Now that the above code is working, the next goal is use this code to spot locat
 <img src="https://github.com/ivsg-psu/Errata_Tutorials_CodeExercises/blob/main/Challenge_02_PathsIntoLines/PathsIntoLines.jpg" height="400" width="400" >
 
 
+# Bonus: Common silly emails and questions
+
+Most students that email me do not include basic information that's needed to get started in the group. If this is one of you, please think about the questions that faculty would ask and see if you can answer them:
+
+* Did you apply to the graduate program?
+* When are you planning to start? And for what degree?
+* What is the link to your webpage / publications / projects? In other words, what is the proof that you did work in the past? In the age of the internet, there is absolutely no reason for students to not have an online portfolio!
+* If you have a degree (MS especially), where can one get a copy of your thesis? How does your thesis relate specifically to the research group? Note: If it does not, do not apply unless you have funding - there are too many other applications whose theses directly align.
+* What are your goals? (academia? industry? government? and where in the world?)
+* What engineering skills do you have that relate to research group? 
+* If you did work in a different research area earlier, why are you switching?
+* Do you need funding? If not, why not, do you have scholarships or similar support? If you need funding, did you apply for common scholarships (NSF, NDSEG, SMART, etc.), and if not, why not? And if you need funding, are your skills high enough to start on a project immediately? (e.g. you can do large-scale automation already) If you cannot, what is your plan to cover the gap, especially considering the department does not generally like large numbers of unfunded students?
+* What leadership skills do you have? Are you ready to lead a project that may have 5 to 10 undergraduate helpers working under you? What proof do you have of this leadership?
+
+
+As well, watch for typos and misspellings. Even for my PhD students, I can only give about 500 hours per student between the time they arrive and the time they graduate. If I have to spend even 20 percent of that time fixing publication structure and grammar issues, which is a typical amount even for very good writers, that is 1.5 months of solid editing. As well, I notice that the worst code tends to come from students that have the worst grammar, which makes sense because both are about rules. 
